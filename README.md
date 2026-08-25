@@ -7,11 +7,10 @@ This repository is a **listing only** — manuscripts and PDFs are **not** inclu
 
 | Edition | Price | Buy (Stripe on Amber HQ) |
 |---|---:|---|
-| Short | $9.99 | [Buy Short Edition](https://hq.amberoneai.com/store/ebooks/buy?bookId=ebook_how-to-build-an-autonomous-ai-agent-that-runs-a-real-busines_mt317qo5&product=short) |
-| Complete | $30.99 | [Buy Complete Edition](https://hq.amberoneai.com/store/ebooks/buy?bookId=ebook_how-to-build-an-autonomous-ai-agent-that-runs-a-real-busines_mt317qo5&product=long) |
+| Short | $9.99 | [Buy Short Edition](https://hq.amberoneai.com/store/ebooks?bookId=ebook_how-to-build-an-autonomous-ai-agent-that-runs-a-real-busines_mt317qo5&product=short) |
+| Complete | $30.99 | [Buy Complete Edition](https://hq.amberoneai.com/store/ebooks?bookId=ebook_how-to-build-an-autonomous-ai-agent-that-runs-a-real-busines_mt317qo5&product=long) |
 
-Full catalog: https://hq.amberoneai.com/store/ebooks  
-If a buy link is still deploying, open the store and select **Building Autonomous AI Agents for Business**.
+Or open the full catalog and select **Building Autonomous AI Agents for Business**: https://hq.amberoneai.com/store/ebooks
 
 ## About
 
